@@ -1,0 +1,1 @@
+Upload index.html, manifest.webmanifest, sw.js and all three icon PNGs to the root of the existing GitHub repository. Open the game in Safari while online, then Share > Add to Home Screen. Launch online once before testing airplane mode. Existing browser saves may not transfer to the installed app. Future releases should update the cache version in sw.js.
