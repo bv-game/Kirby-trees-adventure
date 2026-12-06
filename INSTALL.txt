@@ -1,1 +1,2 @@
-Upload index.html, manifest.webmanifest, sw.js and all three icon PNGs to the root of the existing GitHub repository. Open the game in Safari while online, then Share > Add to Home Screen. Launch online once before testing airplane mode. Existing browser saves may not transfer to the installed app. Future releases should update the cache version in sw.js.
+KIRBY-TREES ADVENTURE — CHRISTMAS EDITION v1.0
+Upload index.html and sw.js to the existing GitHub repository (or all six web files for a fresh installation). Open online first to update the offline cache. On iPhone use Safari > Share > Add to Home Screen. The release uses new save storage; earlier development saves are retained separately.
